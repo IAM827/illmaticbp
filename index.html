@@ -1,1 +1,952 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ILLMATIC BEATS — Original instrumentals, ready to license</title>
+<meta name="description" content="Original hip-hop, trap and R&B instrumentals by ILLMATIC BEATS. Listen, then license for your next release.">
+<meta name="theme-color" content="#2A0A4A">
 
+<link rel="canonical" href="https://illmaticbeats.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type"        content="website">
+<meta property="og:title"       content="ILLMATIC BEATS — Original beats, ready to license">
+<meta property="og:description" content="Hip-hop, trap and R&B instrumentals. Lease or buy exclusive.">
+<meta property="og:image"       content="https://illmaticbeats.com/og.jpg">
+<meta property="og:url"         content="https://illmaticbeats.com/">
+<meta name="twitter:card"       content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "ILLMATIC BEATS",
+  "url": "https://illmaticbeats.com/",
+  "email": "hello@illmaticbeats.com",
+  "genre": ["Hip-Hop", "Trap", "R&B"]
+}
+</script>
+
+<style>
+:root{
+  --bg:#2A0A4A;
+  --panel:#fff;
+  --pink:#E0166B;
+  --accent:#C4115C;
+  --yellow:#FFE14D;
+  --text:#fff;
+  --mute:rgba(255,255,255,.9)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{
+  background:
+    radial-gradient(circle at 50% 12%,rgba(255,225,77,.14),transparent 42%),
+    linear-gradient(160deg,#E5390B 0%,#D4146A 55%,#5B2BD6 100%) fixed;
+  color:var(--text);
+  font:400 1.05rem/1.6 'DM Sans',system-ui,sans-serif;
+  text-align:left;
+  min-height:100vh
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:60;
+  opacity:.045;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
+}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+
+.skip{
+  position:absolute;left:-9999px;top:0;
+  background:var(--yellow);color:var(--bg);
+  padding:.7rem 1.1rem;border-radius:0 0 12px 0;
+  font-weight:700;z-index:100;text-decoration:none
+}
+.skip:focus{left:0}
+
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(42,10,74,.55);
+  backdrop-filter:blur(14px) saturate(140%);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid rgba(255,255,255,.14)
+}
+header > .wrap{
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:.75rem;padding:1.15rem 1.25rem
+}
+.logo{
+  font:800 1rem/1 'Bricolage Grotesque',sans-serif;
+  letter-spacing:.04em;color:#fff;text-decoration:none
+}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:1.4rem}
+nav a{
+  font-weight:700;line-height:1.2;text-decoration:none;
+  transition:color 140ms ease
+}
+nav a:hover{color:var(--yellow)}
+
+main > .wrap{padding-top:0}
+.hero{padding:3.5rem 0 2.35rem;text-align:center}
+h1{
+  font:800 clamp(2.4rem,10.5vw,7.5rem)/.95 'Bricolage Grotesque',sans-serif;
+  letter-spacing:-.03em;color:#fff;text-align:center;
+  text-shadow:0 10px 30px rgba(42,10,74,.28)
+}
+.hero p{
+  margin:1.6rem auto 0;max-width:34ch;
+  font-size:1.25rem;line-height:1.5;color:var(--mute)
+}
+.hero-actions{
+  display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;margin-top:2rem
+}
+section{padding:3rem 0}
+h2{
+  font:800 clamp(1.5rem,4vw,2.3rem)/1.1 'Bricolage Grotesque',sans-serif;
+  margin-bottom:1.5rem;text-align:left
+}
+.eyebrow{
+  font:700 .78rem/1 'DM Sans',sans-serif;letter-spacing:.18em;
+  text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:.65rem
+}
+
+.player{
+  display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:1.75rem;
+  padding:1.85rem;border-radius:28px;background:var(--panel);color:var(--bg);
+  box-shadow:0 24px 60px rgba(42,10,74,.26)
+}
+.now{display:flex;flex-direction:column}
+.now-top{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:.75rem;flex-wrap:wrap
+}
+.now h3{font:800 1.55rem/1.2 'Bricolage Grotesque',sans-serif;color:var(--accent)}
+.copy-btn{
+  padding:.32rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  line-height:1.2;background:rgba(42,10,74,.09);color:var(--bg);
+  transition:background 140ms ease,color 140ms ease
+}
+.copy-btn:hover{background:rgba(42,10,74,.18)}
+.now p{
+  display:inline-flex;align-items:center;gap:.4rem;margin-top:.35rem;
+  font-size:.92rem;font-weight:500;line-height:1.4;color:#5E4380
+}
+.ctrl{display:flex;align-items:center;gap:.65rem;margin:1.3rem 0;flex-wrap:wrap}
+.ctrl button{
+  position:relative;display:grid;place-items:center;width:46px;height:46px;
+  border-radius:50%;background:rgba(42,10,74,.1);
+  transition:background 140ms ease,transform 120ms ease
+}
+.ctrl button:hover{background:rgba(42,10,74,.2);transform:translateY(-1px)}
+.ctrl button.active{background:var(--bg);color:#fff}
+.ctrl button.active::after{
+  content:'';position:absolute;bottom:5px;width:6px;height:6px;
+  border-radius:50%;background:var(--yellow)
+}
+.ctrl button.active[data-repeat="one"]::after{
+  content:'1';bottom:auto;top:4px;right:5px;
+  width:auto;height:auto;background:none;color:var(--yellow);
+  font-size:.65rem;font-weight:800;line-height:1
+}
+.ctrl .big{
+  width:66px;height:66px;background:var(--accent);color:#fff;
+  box-shadow:0 8px 20px rgba(196,17,92,.28)
+}
+.ctrl .big:hover{background:var(--bg)}
+svg{width:48%;height:48%;fill:currentColor}
+
+/* Custom range inputs */
+input[type=range]{
+  -webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:999px;
+  background:linear-gradient(90deg,var(--accent) var(--p,0%),rgba(42,10,74,.12) var(--p,0%));
+  outline:none;cursor:pointer
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:16px;height:16px;border-radius:50%;
+  background:var(--bg);border:3px solid #fff;
+  box-shadow:0 2px 6px rgba(42,10,74,.35);cursor:pointer
+}
+input[type=range]::-moz-range-thumb{
+  width:16px;height:16px;border-radius:50%;background:var(--bg);
+  border:3px solid #fff;box-shadow:0 2px 6px rgba(42,10,74,.35);cursor:pointer
+}
+.time{
+  display:flex;justify-content:space-between;align-items:baseline;
+  margin-top:.25rem;font-size:.9rem;line-height:1.2;
+  font-variant-numeric:tabular-nums;color:#5E4380
+}
+
+/* Spectrum visualizer */
+.viz{
+  display:flex;align-items:flex-end;gap:2px;
+  height:56px;margin-top:1rem;overflow:hidden
+}
+.viz i{
+  flex:1;height:4px;min-height:4px;border-radius:99px;
+  background:linear-gradient(180deg,var(--yellow) 0%,var(--pink) 60%,var(--accent) 100%);
+  transition:height 70ms linear
+}
+body.playing.meter-fallback .viz i{
+  animation:vizFallback 1s ease-in-out infinite alternate
+}
+@keyframes vizFallback{from{height:8px}to{height:28px}}
+
+.vol{
+  display:flex;align-items:center;gap:.6rem;margin-top:1rem;
+  font-size:.9rem;line-height:1.2;color:#5E4380
+}
+.vol input{max-width:140px}
+#msg{margin-top:.8rem;color:#B0004A;font-size:.95rem;line-height:1.35;min-height:1.35em}
+
+.track-col{display:flex;flex-direction:column;gap:.75rem}
+.search-row{position:relative;display:flex;align-items:center}
+.search-input{
+  width:100%;padding:.52rem 2.2rem .52rem .85rem;border-radius:12px;
+  border:1px solid rgba(42,10,74,.16);background:rgba(42,10,74,.04);
+  color:var(--bg);font:400 .92rem/1.3 'DM Sans',system-ui,sans-serif;
+  transition:border-color 140ms ease,background 140ms ease
+}
+.search-input::placeholder{color:#6F5691}
+.search-input:focus{outline:none;border-color:var(--accent);background:#fff}
+.clear-btn{
+  position:absolute;right:.45rem;display:grid;place-items:center;
+  width:26px;height:26px;border-radius:50%;font-size:.82rem;font-weight:700;
+  color:#5E4380;opacity:0;pointer-events:none;
+  transition:background 140ms ease,opacity 140ms ease
+}
+.clear-btn.visible{opacity:1;pointer-events:auto}
+.clear-btn:hover{background:rgba(42,10,74,.12);color:var(--bg)}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+.filter-btn{
+  padding:.38rem .85rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  line-height:1.2;background:rgba(42,10,74,.09);color:var(--bg);
+  transition:background 140ms ease,color 140ms ease
+}
+.filter-btn:hover{background:rgba(42,10,74,.18)}
+.filter-btn.on{background:var(--accent);color:#fff}
+
+ul{list-style:none;padding:0;display:grid;gap:.45rem;max-height:340px;overflow:auto;align-content:start}
+li button{
+  display:grid;grid-template-columns:48px 1fr;grid-template-rows:auto auto;
+  column-gap:.85rem;align-items:center;width:100%;
+  padding:.6rem .8rem;border-radius:14px;border-left:3px solid transparent;
+  text-align:left;
+  transition:background 140ms ease,transform 120ms ease,border-color 140ms ease
+}
+li button:hover{background:rgba(42,10,74,.08);transform:translateX(2px)}
+li button.on{background:var(--bg);color:#fff;border-left-color:var(--yellow)}
+.thumb{
+  position:relative;display:block;width:48px;height:48px;
+  border-radius:10px;overflow:hidden;grid-row:1 / span 2
+}
+.thumb-ph{
+  position:absolute;inset:0;display:grid;place-items:center;
+  font:800 .9rem/1 'Bricolage Grotesque',sans-serif;color:#fff;
+  background:linear-gradient(135deg,var(--accent),#5B2BD6)
+}
+.thumb img{
+  position:relative;width:100%;height:100%;object-fit:cover;display:block
+}
+.tt{font-weight:700;line-height:1.3;grid-column:2}
+li button.on .tt::after{
+  content:"";display:inline-block;width:7px;height:7px;margin-left:.55rem;
+  border-radius:50%;background:var(--yellow);
+  animation:pulse 1.2s ease-in-out infinite;vertical-align:middle
+}
+@keyframes pulse{50%{opacity:.25}}
+.meta{font-size:.88rem;line-height:1.35;opacity:.82;grid-column:2}
+.meta.empty{padding:1rem;opacity:.7}
+
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.tier{
+  position:relative;display:flex;flex-direction:column;padding:1.75rem;
+  border-radius:24px;color:var(--bg);
+  box-shadow:0 16px 36px rgba(42,10,74,.18);
+  transition:transform 160ms ease,box-shadow 160ms ease
+}
+.tier:hover{transform:translateY(-3px);box-shadow:0 22px 46px rgba(42,10,74,.26)}
+.tier:nth-child(1){background:#fff}
+.tier:nth-child(2){background:var(--yellow)}
+.tier:nth-child(3){background:var(--bg);color:#fff}
+.tier h3{font:800 1.15rem 'Bricolage Grotesque',sans-serif}
+.price{font:800 2.4rem 'Bricolage Grotesque',sans-serif;margin:.6rem 0}
+.tier ul{display:block;max-height:none;margin-bottom:1.4rem;flex:1}
+.tier li{padding:.35rem 0;border-top:2px solid rgba(20,16,74,.18)}
+.tier:nth-child(3) li{border-color:rgba(255,255,255,.25)}
+.badge{
+  position:absolute;top:-11px;left:1.75rem;padding:.42rem .7rem;
+  border-radius:999px;background:var(--bg);color:var(--yellow);
+  font:800 .68rem/1 'DM Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase
+}
+.btn{
+  display:inline-block;padding:.8rem 1.4rem;border-radius:999px;
+  background:var(--bg);color:#fff;font-weight:700;text-align:center;
+  text-decoration:none;
+  transition:background 140ms ease,transform 120ms ease
+}
+.btn:hover{background:#000;transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.tier:nth-child(3) .btn{background:var(--yellow);color:var(--bg)}
+.tier:nth-child(3) .btn:hover{background:#fff}
+
+.about{
+  padding:2rem;border-radius:24px;background:rgba(42,10,74,.28);
+  border:1px solid rgba(255,255,255,.14)
+}
+.about p{max-width:62ch;margin-bottom:1rem}
+.about p:last-child{margin-bottom:0}
+.about a{color:var(--yellow);font-weight:700}
+
+footer{padding:2.5rem 0;color:var(--mute);font-size:.9rem;line-height:1.4}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:760px){
+  .player{grid-template-columns:1fr}
+  nav{gap:1rem}
+  .about{padding:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .viz i,.tier,.btn,.ctrl button,li button,.filter-btn,.copy-btn,.search-input,.clear-btn,nav a{transition:none}
+  body.playing.meter-fallback .viz i{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  li button.on .tt::after{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#beats">Skip to beats</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">ILLMATIC BEATS</a>
+    <nav>
+      <a href="#beats">Beats</a>
+      <a href="#licensing">Licensing</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero" id="top">
+      <h1>ILLMATIC<br>BEATS</h1>
+      <p>Original instrumentals, ready to record over and ready to license.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#beats">Hear the beats</a>
+        <a class="btn ghost" href="#licensing">Licensing</a>
+      </div>
+    </div>
+
+    <section id="beats">
+      <p class="eyebrow">01 — Catalog</p>
+      <h2>Listen</h2>
+
+      <div class="player">
+        <div class="now">
+          <div class="now-top" aria-live="polite">
+            <h3 id="now">&nbsp;</h3>
+            <button type="button" class="copy-btn" id="copyMeta" aria-label="Copy selected beat title, BPM, and key">Copy info</button>
+          </div>
+          <p id="sub">&nbsp;</p>
+          <div class="ctrl">
+            <button id="prev" aria-label="Previous beat"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM9 12l10-7v14z"/></svg></button>
+            <button id="play" class="big" aria-label="Play"><svg viewBox="0 0 24 24" id="pi"><path d="M8 5v14l11-7z"/></svg></button>
+            <button id="next" aria-label="Next beat"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5l10 7L5 19z"/></svg></button>
+            <button id="shuffle" aria-pressed="false" aria-label="Shuffle: Off" title="Shuffle: Off"><svg viewBox="0 0 24 24"><path d="M10.59 9.17L5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41l-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z"/></svg></button>
+            <button id="repeat" data-repeat="off" aria-label="Repeat: Off" title="Repeat: Off"><svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg></button>
+          </div>
+          <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek">
+          <div class="time"><span id="cur">0:00</span><span id="dur">0:00</span></div>
+          <div class="viz" id="viz" aria-hidden="true"></div>
+          <label class="vol">Volume <input type="range" id="vol" min="0" max="1" step="0.01" value="0.9"></label>
+          <div id="msg" role="status"></div>
+        </div>
+
+        <div class="track-col">
+          <div class="search-row">
+            <input type="search" id="search" class="search-input" placeholder="Search title, genre, BPM, or key..." aria-label="Filter beats by title, genre, BPM, or key">
+            <button type="button" id="clearSearch" class="clear-btn" aria-label="Clear search">&times;</button>
+          </div>
+          <div class="filters" id="filters" role="group" aria-label="Filter beats by genre"></div>
+          <ul id="list" aria-label="Beat list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="licensing">
+      <p class="eyebrow">02 — Licensing</p>
+      <h2>Pick a license</h2>
+      <!-- Swap each href for a Stripe / Lemon Squeezy / Gumroad link when ready.
+           The dynamic subject body below is fine for mailto but not needed for
+           a hosted checkout. -->
+      <div class="tiers">
+        <div class="tier">
+          <h3>MP3 Lease</h3>
+          <div class="price">$29</div>
+          <ul>
+            <li>High-quality MP3 file</li>
+            <li>Up to 50,000 streams</li>
+            <li>1 song, non-exclusive</li>
+            <li>Credit: Prod. by ILLMATIC BEATS</li>
+          </ul>
+          <a class="btn" data-license="MP3 Lease" href="mailto:hello@illmaticbeats.com?subject=MP3%20Lease">Get this license</a>
+        </div>
+        <div class="tier">
+          <span class="badge">Most popular</span>
+          <h3>WAV Lease</h3>
+          <div class="price">$59</div>
+          <ul>
+            <li>WAV and MP3 files</li>
+            <li>Up to 250,000 streams</li>
+            <li>1 music video</li>
+            <li>Credit: Prod. by ILLMATIC BEATS</li>
+          </ul>
+          <a class="btn" data-license="WAV Lease" href="mailto:hello@illmaticbeats.com?subject=WAV%20Lease">Get this license</a>
+        </div>
+        <div class="tier">
+          <h3>Exclusive</h3>
+          <div class="price">$299</div>
+          <ul>
+            <li>WAV and track stems</li>
+            <li>Unlimited streams</li>
+            <li>Beat removed from the site</li>
+            <li>You own the sound, I keep the composition credit</li>
+          </ul>
+          <a class="btn" data-license="Exclusive License" href="mailto:hello@illmaticbeats.com?subject=Exclusive%20License">Get this license</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div id="about" class="about">
+        <p class="eyebrow">03 — About</p>
+        <h2>About</h2>
+        <p>ILLMATIC BEATS is a producer making hip-hop, trap and R&amp;B instrumentals for artists who want a sound of their own. Every beat here is original and available to license.</p>
+        <p>Heard something you like? Pick a license above. Want something built from scratch? <a href="mailto:hello@illmaticbeats.com">Email me</a> about custom work.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    &copy; <span id="yr"></span> ILLMATIC BEATS &middot; illmaticbeats.com
+  </div>
+</footer>
+
+<noscript>
+  <div class="wrap" style="padding:2rem 1.25rem;text-align:center">
+    <p>This player needs JavaScript. Email <a href="mailto:hello@illmaticbeats.com" style="color:var(--yellow)">hello@illmaticbeats.com</a> to hear beats.</p>
+  </div>
+</noscript>
+
+<!-- Audio element: same-origin only. If you ever move audio to a CDN,
+     add crossorigin="anonymous" here AND configure CORS headers there. -->
+<audio id="a" preload="metadata"></audio>
+
+<script>
+// ============================================================
+// EDIT: one entry per beat. `art` is optional (falls back to
+// initials on a gradient). Keep filenames lowercase, hyphenated,
+// no spaces — GitHub Pages is case-sensitive Linux.
+// ============================================================
+const tracks = [
+  { title:"Prada",      genre:"Trap", bpm:142, key:"F# min", art:"art/prada.jpg",      src:"audio/prada.mp3" },
+  { title:"Gold Teeth", genre:"Trap", bpm:140, key:"C min",  art:"art/gold-teeth.jpg", src:"audio/gold-teeth.mp3" },
+  { title:"Slow Burn",  genre:"R&B",  bpm:78,  key:"A min",  art:"art/slow-burn.jpg",  src:"audio/slow-burn.mp3" }
+];
+
+const CONTACT_EMAIL = 'hello@illmaticbeats.com';
+
+const $ = id => document.getElementById(id);
+const a = $('a');
+const fmt = s => isFinite(s) ? Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0') : '0:00';
+const slug = t => t.title.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const PLAY  = '<path d="M8 5v14l11-7z"/>';
+const PAUSE = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+const REPEAT_MODES = ['off','all','one'];
+
+let currentIndex = 0;
+let activeGenre = 'All';
+let searchQuery = '';
+let repeatMode = 'off';
+let shuffled = false;
+let playHistory = [];
+let seeking = false;
+
+// ------------------------------------------------------------
+// Spectrum visualizer
+// ------------------------------------------------------------
+const VIZ_BARS = window.matchMedia('(max-width:480px)').matches ? 24 : 40;
+const vizRoot = $('viz');
+const bars = [];
+for (let b = 0; b < VIZ_BARS; b++){
+  const el = document.createElement('i');
+  vizRoot.appendChild(el);
+  bars.push(el);
+}
+
+let audioCtx = null;
+let analyser = null;
+let freqData = null;
+let rafId = null;
+
+function initAnalyser(){
+  if (analyser) return true;
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!Ctx) { document.body.classList.add('meter-fallback'); return false; }
+  try {
+    audioCtx = new Ctx();
+    const source = audioCtx.createMediaElementSource(a);
+    analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 256;
+    analyser.smoothingTimeConstant = 0.72;
+    source.connect(analyser);
+    analyser.connect(audioCtx.destination);
+    freqData = new Uint8Array(analyser.frequencyBinCount);
+    return true;
+  } catch (err) {
+    document.body.classList.add('meter-fallback');
+    return false;
+  }
+}
+
+function unlock(){
+  if (!initAnalyser()) return;
+  if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume().catch(()=>{});
+}
+
+function resetMeter(){
+  bars.forEach(b => { b.style.height = '4px'; });
+}
+
+function drawBeat(){
+  if (!analyser || !freqData || a.paused){ rafId = null; return; }
+  analyser.getByteFrequencyData(freqData);
+
+  // Map freq bins to bar heights
+  const step = freqData.length / VIZ_BARS;
+  for (let b = 0; b < VIZ_BARS; b++){
+    let peak = 0;
+    const lo = Math.floor(b * step), hi = Math.floor((b + 1) * step);
+    for (let k = lo; k < hi; k++) peak = Math.max(peak, freqData[k]);
+    const h = Math.max(4, Math.pow(peak / 255, 1.4) * 56);
+    bars[b].style.height = h.toFixed(1) + 'px';
+  }
+
+  rafId = requestAnimationFrame(drawBeat);
+}
+
+// ------------------------------------------------------------
+// Filtering + rendering
+// ------------------------------------------------------------
+function getGenres(){
+  const seen = new Set(['All']);
+  tracks.forEach(t => { if (t.genre) seen.add(t.genre); });
+  return Array.from(seen);
+}
+
+function matchesSearch(track, q){
+  if (!q) return true;
+  const hay = [track.title, track.genre, String(track.bpm), track.bpm + ' bpm', track.key]
+    .join(' ').toLowerCase();
+  return hay.includes(q);
+}
+
+function getVisibleIndices(){
+  const q = searchQuery.trim().toLowerCase();
+  const out = [];
+  tracks.forEach((t, idx) => {
+    const g = activeGenre === 'All' || t.genre === activeGenre;
+    if (g && matchesSearch(t, q)) out.push(idx);
+  });
+  return out;
+}
+
+function renderFilters(){
+  const genres = getGenres();
+  $('filters').innerHTML = genres.map(g =>
+    `<button type="button" class="filter-btn ${g === activeGenre ? 'on' : ''}" data-genre="${g}" aria-pressed="${g === activeGenre}">${g}</button>`
+  ).join('');
+}
+
+function thumbMarkup(t){
+  const initials = t.title.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const img = t.art
+    ? `<img src="${t.art}" alt="" width="48" height="48" loading="lazy">`
+    : '';
+  return `<span class="thumb" aria-hidden="true"><span class="thumb-ph">${initials}</span>${img}</span>`;
+}
+
+function render(){
+  const visible = getVisibleIndices();
+  if (!visible.length){
+    const detail = searchQuery.trim()
+      ? ` for "${searchQuery.trim()}"`
+      : (activeGenre !== 'All' ? ` in ${activeGenre}` : '');
+    $('list').innerHTML = `<li><span class="meta empty">No matching beats${detail}.</span></li>`;
+    return;
+  }
+  $('list').innerHTML = visible.map(n => {
+    const t = tracks[n];
+    return `<li><button data-n="${n}" class="${n === currentIndex ? 'on' : ''}" ${n === currentIndex ? 'aria-current="true"' : ''}>`
+      + thumbMarkup(t)
+      + `<span class="tt">${t.title}</span>`
+      + `<span class="meta">${t.genre} &middot; ${t.bpm} BPM &middot; ${t.key}</span>`
+      + `</button></li>`;
+  }).join('');
+}
+
+function markActive(){
+  $('list').querySelectorAll('button').forEach(btn => {
+    const on = +btn.dataset.n === currentIndex;
+    btn.classList.toggle('on', on);
+    if (on) btn.setAttribute('aria-current', 'true');
+    else btn.removeAttribute('aria-current');
+  });
+}
+
+function updateLicenseLinks(t){
+  const info = `${t.title} (${t.bpm} BPM, ${t.key})`;
+  document.querySelectorAll('.tier .btn[data-license]').forEach(link => {
+    const tier = link.dataset.license;
+    const subject = encodeURIComponent(`${tier} - ${info}`);
+    const body = encodeURIComponent(
+      `Hi ILLMATIC BEATS,\n\nI'm interested in licensing "${info}" under the ${tier} option.\n\nArtist / Project name:\n`
+    );
+    link.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    link.textContent = `Get ${tier}`;
+  });
+}
+
+function updateUrlParam(t){
+  try {
+    const url = new URL(location.href);
+    url.searchParams.set('beat', slug(t));
+    history.replaceState(null, '', url);
+  } catch (e) { /* ignore */ }
+}
+
+function updateMediaSession(t){
+  if (!('mediaSession' in navigator) || !('MediaMetadata' in window)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: t.title,
+      artist: 'ILLMATIC BEATS',
+      album: 'Beats'
+    });
+  } catch (e) { /* ignore */ }
+}
+
+function trackPlay(t){
+  if (typeof window.goatcounter !== 'undefined' && window.goatcounter.count){
+    try {
+      window.goatcounter.count({
+        path: 'play/' + slug(t),
+        title: t.title,
+        event: true
+      });
+    } catch (e) { /* ignore */ }
+  }
+}
+
+// ------------------------------------------------------------
+// Playback
+// ------------------------------------------------------------
+function load(n, play, opts = {}){
+  const { recordHistory = true, updateUrl = true } = opts;
+  const nextIndex = (n + tracks.length) % tracks.length;
+  if (recordHistory && nextIndex !== currentIndex) playHistory.push(currentIndex);
+  currentIndex = nextIndex;
+
+  const t = tracks[currentIndex];
+  a.src = t.src;
+  $('now').textContent = t.title;
+  $('sub').textContent = `${t.genre} · ${t.bpm} BPM · ${t.key}`;
+  $('msg').textContent = '';
+  $('seek').value = 0;
+  $('cur').textContent = '0:00';
+  $('dur').textContent = '0:00';
+  paintRange($('seek'));
+  resetMeter();
+  updateLicenseLinks(t);
+  updateMediaSession(t);
+  if (updateUrl) updateUrlParam(t);
+  markActive();
+
+  if (play){
+    trackPlay(t);
+    a.play().catch(()=>{});
+  }
+}
+
+function pickRandom(pool){
+  const c = pool.filter(x => x !== currentIndex);
+  if (!c.length) return currentIndex;
+  return c[Math.floor(Math.random() * c.length)];
+}
+
+function playNext(play, fromEnded = false){
+  const visible = getVisibleIndices();
+  const pool = visible.length ? visible : tracks.map((_, i) => i);
+
+  if (shuffled){
+    if (!fromEnded || repeatMode === 'all' || playHistory.length < pool.length - 1){
+      load(pickRandom(pool), play);
+      return;
+    }
+    a.currentTime = 0;
+    $('seek').value = 0; paintRange($('seek')); $('cur').textContent = '0:00';
+    return;
+  }
+
+  const pos = pool.indexOf(currentIndex);
+  const atEnd = pos === -1 ? currentIndex >= tracks.length - 1 : pos >= pool.length - 1;
+
+  if (fromEnded && repeatMode === 'off' && atEnd){
+    a.currentTime = 0;
+    $('seek').value = 0; paintRange($('seek')); $('cur').textContent = '0:00';
+    return;
+  }
+
+  const nextPos = pos === -1 ? 0 : (pos + 1) % pool.length;
+  load(pool[nextPos], play);
+}
+
+function playPrev(play){
+  const visible = getVisibleIndices();
+  const pool = visible.length ? visible : tracks.map((_, i) => i);
+
+  if (shuffled && playHistory.length){
+    const prev = playHistory.pop();
+    load(prev, play, { recordHistory: false });
+    return;
+  }
+
+  const pos = pool.indexOf(currentIndex);
+  const prevPos = pos === -1 ? 0 : (pos - 1 + pool.length) % pool.length;
+  load(pool[prevPos], play);
+}
+
+function toggle(){ a.paused ? a.play().catch(()=>{}) : a.pause(); }
+
+function toggleShuffle(){
+  shuffled = !shuffled;
+  const btn = $('shuffle');
+  btn.classList.toggle('active', shuffled);
+  btn.setAttribute('aria-pressed', String(shuffled));
+  const label = shuffled ? 'Shuffle: On' : 'Shuffle: Off';
+  btn.setAttribute('aria-label', label);
+  btn.title = label;
+  $('msg').textContent = label;
+}
+
+function cycleRepeat(){
+  repeatMode = REPEAT_MODES[(REPEAT_MODES.indexOf(repeatMode) + 1) % REPEAT_MODES.length];
+  const btn = $('repeat');
+  btn.dataset.repeat = repeatMode;
+  btn.classList.toggle('active', repeatMode !== 'off');
+  const labels = { off:'Repeat: Off', all:'Repeat: All beats', one:'Repeat: Current beat' };
+  btn.setAttribute('aria-label', labels[repeatMode]);
+  btn.title = labels[repeatMode];
+  $('msg').textContent = labels[repeatMode];
+}
+
+async function copyBeatMeta(){
+  const t = tracks[currentIndex];
+  if (!t) return;
+  const text = `${t.title} · ${t.bpm} BPM · ${t.key}`;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      await navigator.clipboard.writeText(text);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+    $('msg').textContent = `Copied "${text}"`;
+  } catch (e){
+    $('msg').textContent = `Beat info: ${text}`;
+  }
+}
+
+function syncClearButton(){
+  $('clearSearch').classList.toggle('visible', searchQuery.length > 0);
+}
+
+function paintRange(el){
+  const min = +el.min || 0, max = +el.max || 100;
+  const pct = ((+el.value - min) / (max - min)) * 100;
+  el.style.setProperty('--p', pct + '%');
+}
+
+// ------------------------------------------------------------
+// Event wiring
+// ------------------------------------------------------------
+$('search').oninput = e => {
+  searchQuery = e.target.value;
+  syncClearButton();
+  render();
+};
+
+$('clearSearch').onclick = () => {
+  searchQuery = '';
+  $('search').value = '';
+  syncClearButton();
+  $('search').focus();
+  render();
+};
+
+// Filter clicks only toggle classes — never rebuild filters — so focus is kept.
+$('filters').onclick = e => {
+  const btn = e.target.closest('.filter-btn');
+  if (!btn) return;
+  activeGenre = btn.dataset.genre;
+  $('filters').querySelectorAll('.filter-btn').forEach(b => {
+    const on = b.dataset.genre === activeGenre;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', String(on));
+  });
+  render();
+};
+
+$('copyMeta').onclick = copyBeatMeta;
+
+$('play').onclick = () => { unlock(); toggle(); };
+$('prev').onclick = () => { unlock(); playPrev(!a.paused); };
+$('next').onclick = () => { unlock(); playNext(!a.paused, false); };
+$('shuffle').onclick = toggleShuffle;
+$('repeat').onclick = cycleRepeat;
+
+$('list').onclick = e => {
+  const b = e.target.closest('button');
+  if (!b || !b.dataset.n) return;
+  unlock();
+  load(+b.dataset.n, true);
+};
+
+$('vol').oninput = e => {
+  a.volume = +e.target.value;
+  paintRange(e.target);
+  try { localStorage.setItem('illmatic.vol', e.target.value); } catch (err) {}
+};
+
+$('seek').oninput  = e => {
+  seeking = true;
+  if (isFinite(a.duration)) a.currentTime = (e.target.value / 1000) * a.duration;
+  paintRange(e.target);
+};
+$('seek').onchange = () => { seeking = false; };
+
+a.onplay = () => {
+  document.body.classList.add('playing');
+  $('pi').innerHTML = PAUSE;
+  $('play').setAttribute('aria-label', 'Pause');
+  unlock();
+  if (!rafId) rafId = requestAnimationFrame(drawBeat);
+};
+
+a.onpause = () => {
+  document.body.classList.remove('playing');
+  $('pi').innerHTML = PLAY;
+  $('play').setAttribute('aria-label', 'Play');
+  if (rafId){ cancelAnimationFrame(rafId); rafId = null; }
+  resetMeter();
+};
+
+a.onended = () => {
+  if (repeatMode === 'one'){
+    a.currentTime = 0;
+    a.play().catch(()=>{});
+  } else {
+    playNext(true, true);
+  }
+};
+
+a.onloadedmetadata = () => {
+  $('dur').textContent = fmt(a.duration);
+};
+
+a.ontimeupdate = () => {
+  if (seeking) return;
+  $('cur').textContent = fmt(a.currentTime);
+  if (a.duration){
+    $('seek').value = (a.currentTime / a.duration) * 1000;
+    paintRange($('seek'));
+  }
+};
+
+a.onerror = () => {
+  $('msg').textContent = `Couldn't load ${tracks[currentIndex].src}. Check the file name and folder.`;
+};
+
+// Media Session (lock-screen + hardware keys on mobile)
+if ('mediaSession' in navigator){
+  try {
+    navigator.mediaSession.setActionHandler('nexttrack',  () => playNext(true, false));
+    navigator.mediaSession.setActionHandler('previoustrack', () => playPrev(true));
+    navigator.mediaSession.setActionHandler('play',  () => a.play().catch(()=>{}));
+    navigator.mediaSession.setActionHandler('pause', () => a.pause());
+  } catch (e) { /* ignore */ }
+}
+
+// Reveal on scroll (only if IntersectionObserver exists)
+if ('IntersectionObserver' in window){
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('#licensing, #about, .tier').forEach(el => {
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+}
+
+// ------------------------------------------------------------
+// Boot
+// ------------------------------------------------------------
+$('yr').textContent = new Date().getFullYear();
+
+try {
+  const saved = parseFloat(localStorage.getItem('illmatic.vol'));
+  if (isFinite(saved) && saved >= 0 && saved <= 1){
+    $('vol').value = saved;
+    a.volume = saved;
+  } else {
+    a.volume = 0.9;
+  }
+} catch (e){ a.volume = 0.9; }
+
+paintRange($('vol'));
+paintRange($('seek'));
+renderFilters();
+render();
+
+const params = new URLSearchParams(location.search);
+const startSlug = params.get('beat');
+let startIdx = tracks.findIndex(t => slug(t) === startSlug);
+if (startIdx < 0) startIdx = 0;
+load(startIdx, false, { recordHistory: false, updateUrl: false });
+</script>
+</body>
+</html>
